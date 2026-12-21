@@ -7,11 +7,11 @@ import { ScrollSmoother } from "gsap/ScrollSmoother";
 
 gsap.registerPlugin(ScrollTrigger, ScrollSmoother);
 
-import about from "../images/about.jpg";
-import hero from "../images/hero.jpg";
-import cbz from "../images/cbz.png";
-import server from "../images/server.png";
-import subnet from "../images/subnet.png";
+import about from "../images/about.webp";
+import hero from "../images/hero.webp";
+import cbz from "../images/cbz.webp";
+import server from "../images/server.webp";
+import subnet from "../images/subnet.webp";
 
 const Home = () => {
   const heroleft = useRef();
